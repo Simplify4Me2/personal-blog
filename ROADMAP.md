@@ -217,7 +217,7 @@ personal-blog/
 
 ---
 
-## Phase 1 — Scaffold
+## Phase 1 — ✅ Completed — Scaffold
 
 ### S1.1 — Scaffold the app
 - **Goal:** a running React 19 + TS app in `app/`.
@@ -282,7 +282,7 @@ personal-blog/
 - **Gotcha:** jsdom has no `window.matchMedia`. You'll need a small mock in the setup file before S4.5.
 - **Docs:** https://vitest.dev/guide/ · https://testing-library.com/docs/react-testing-library/intro
 - **Done when:**
-  - [ ] `npm run test:run` runs, even if there are no tests yet.
+  - [x] `npm run test:run` runs, fails if there are no tests yet.
 
 ### S2.2 — First smoke test
 - **Goal:** prove the pipeline works.
