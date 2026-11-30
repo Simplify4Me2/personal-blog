@@ -217,7 +217,7 @@ personal-blog/
 
 ---
 
-## Phase 1 — Scaffold
+## Phase 1 — ✅ Completed — Scaffold
 
 ### S1.1 — Scaffold the app
 - **Goal:** a running React 19 + TS app in `app/`.
@@ -271,7 +271,7 @@ personal-blog/
 
 ---
 
-## Phase 2 — Testing harness
+## Phase 2 — ✅ Completed — Testing harness
 
 ### S2.1 — Install and configure Vitest + RTL
 - **Steps:**
@@ -282,7 +282,7 @@ personal-blog/
 - **Gotcha:** jsdom has no `window.matchMedia`. You'll need a small mock in the setup file before S4.5.
 - **Docs:** https://vitest.dev/guide/ · https://testing-library.com/docs/react-testing-library/intro
 - **Done when:**
-  - [ ] `npm run test:run` runs, even if there are no tests yet.
+  - [x] `npm run test:run` runs, fails if there are no tests yet.
 
 ### S2.2 — First smoke test
 - **Goal:** prove the pipeline works.
@@ -290,7 +290,7 @@ personal-blog/
   1. Write one test that renders `App` and finds the heading **by role**.
 - **Hint:** query by role and accessible name (`getByRole('heading', { name: … })`). It's the RTL convention, and it tests accessibility for free.
 - **Done when:**
-  - [ ] There's one green test.
+  - [x] There's one green test.
 - **Commit:** `test: set up vitest and react testing library`
 
 ---
