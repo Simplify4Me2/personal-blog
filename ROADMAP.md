@@ -271,7 +271,7 @@ personal-blog/
 
 ---
 
-## Phase 2 — Testing harness
+## Phase 2 — ✅ Completed — Testing harness
 
 ### S2.1 — Install and configure Vitest + RTL
 - **Steps:**
@@ -290,7 +290,7 @@ personal-blog/
   1. Write one test that renders `App` and finds the heading **by role**.
 - **Hint:** query by role and accessible name (`getByRole('heading', { name: … })`). It's the RTL convention, and it tests accessibility for free.
 - **Done when:**
-  - [ ] There's one green test.
+  - [x] There's one green test.
 - **Commit:** `test: set up vitest and react testing library`
 
 ---
