@@ -2,6 +2,7 @@
   "name": "app",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://github.com/Simplify4Me2/personal-blog",
   "type": "module",
   "scripts": {
     "dev": "vite",
